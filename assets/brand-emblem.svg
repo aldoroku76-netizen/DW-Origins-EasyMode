@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="dwo-seal-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#090C11"/>
+    </linearGradient>
+    <linearGradient id="dwo-crimson-hi" x1="14" y1="8" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="55%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <linearGradient id="dwo-gold" x1="24" y1="22" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EED49B"/>
+      <stop offset="50%" stop-color="#D4AF6A"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Octagonal Imperial Seal Backing -->
+  <polygon
+    points="18,4 46,4 60,18 60,46 46,60 18,60 4,46 4,18"
+    fill="url(#dwo-seal-bg)"
+    stroke="#253042"
+    stroke-width="1.6"
+  />
+  <polygon
+    points="20,7.5 44,7.5 56.5,20 56.5,44 44,56.5 20,56.5 7.5,44 7.5,20"
+    fill="none"
+    stroke="#D4AF6A"
+    stroke-opacity="0.28"
+    stroke-width="1"
+  />
+
+  <!-- Left Crescent Halberd Blade -->
+  <path
+    d="M30 27.5 L12.5 16.5 C15 24.5 18.5 30 24.5 34.5 L30 31.5 Z"
+    fill="#BE123C"
+  />
+  <path
+    d="M30 27.5 L12.5 16.5 L22.5 28.5 L30 30 Z"
+    fill="url(#dwo-crimson-hi)"
+  />
+
+  <!-- Right Crescent Halberd Blade -->
+  <path
+    d="M34 27.5 L51.5 16.5 C49 24.5 45.5 30 39.5 34.5 L34 31.5 Z"
+    fill="#9F1239"
+  />
+  <path
+    d="M34 27.5 L51.5 16.5 L41.5 28.5 L34 30 Z"
+    fill="url(#dwo-crimson-hi)"
+  />
+
+  <!-- Vertical Halberd Spear Spine (Chiseled Two-Tone) -->
+  <polygon points="32,7.5 34.6,23.5 32,56.5" fill="#9F1239" />
+  <polygon points="32,7.5 29.4,23.5 32,56.5" fill="url(#dwo-crimson-hi)" />
+
+  <!-- Imperial Gold Crossguard & Diamond Seal Monogram -->
+  <polygon
+    points="32,23.5 39.5,31 32,38.5 24.5,31"
+    fill="#0B0E14"
+    stroke="url(#dwo-gold)"
+    stroke-width="2"
+  />
+  <polygon points="32,27 35.8,31 32,35 28.2,31" fill="url(#dwo-gold)" />
+
+  <!-- Pommel Collar -->
+  <rect x="29.5" y="45" width="5" height="2.2" rx="0.8" fill="url(#dwo-gold)" />
+</svg>

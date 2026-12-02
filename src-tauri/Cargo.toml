@@ -1,0 +1,44 @@
+[package]
+name = "dwo-enterprise-launcher"
+version = "1.0.0"
+description = "DWOrigins Super — Created by Timotius"
+authors = ["Timotius"]
+license = "LicenseRef-Proprietary"
+edition = "2021"
+
+[package.metadata.tauri-winres]
+CompanyName = "Timotius"
+FileDescription = "DWOrigins Super — Created by Timotius"
+ProductName = "DWOrigins Super"
+LegalCopyright = "Copyright (c) 2026 Timotius. All Rights Reserved."
+LegalTrademarks = "DWOrigins Super™ — Exclusive IP of Timotius"
+OriginalFilename = "DWOrigins Super.exe"
+Comments = "Created by Timotius | Unauthorized redistribution prohibited."
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+iced-x86 = { version = "1.21", features = ["code_asm", "decoder", "intel"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["json", "env-filter"] }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2"
+parking_lot = "0.12"
+once_cell = "1.20"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_System_Diagnostics_Debug",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_Memory",
+  "Win32_System_ProcessStatus",
+  "Win32_System_SystemInformation",
+  "Win32_System_Threading"
+] }

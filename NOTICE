@@ -1,0 +1,18 @@
+INTELLECTUAL PROPERTY & THIRD-PARTY NOTICE
+
+DWOrigins Super
+Copyright (c) 2026 Timotius. All Rights Reserved.
+
+1. PROPRIETARY OWNERSHIP
+   DWOrigins Super — including the standalone Rust x86_64 Auto Assembler
+   engine, embedded curated module definitions, atomic transaction manager,
+   diagnostic probe, Windows PE manifest & metadata setup, UI/UX frontend,
+   custom geometric SVG icon set, brand emblem, documentation, and compiled
+   Windows executables — is exclusively owned by Timotius.
+
+2. OPEN-SOURCE RUNTIME DEPENDENCIES
+   DWOrigins Super statically/dynamically bundles standard open-source runtime
+   crates and npm packages (including Tauri, iced-x86, tokio, windows-rs,
+   thiserror, tracing, parking_lot, chrono, serde, React, Zustand, Tailwind CSS,
+   Lenis, and Lucide), each retaining its respective upstream open-source
+   license.

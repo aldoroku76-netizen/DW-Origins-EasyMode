@@ -1,0 +1,44 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+
+DWOrigins Super
+Copyright (c) 2026 Timotius. All Rights Reserved.
+
+NOTICE OF EXCLUSIVE OWNERSHIP
+
+This software product ("DWOrigins Super"), including without limitation its Rust
+x86_64 Auto Assembler and memory-patching engine, process telemetry modules,
+React/TypeScript frontend architecture, design system tokens, custom geometric
+vector SVG icons, bespoke Halberd/Blade & Imperial Seal Monogram brand emblem,
+documentation, build scripts, and compiled executable binaries, is the exclusive
+proprietary intellectual property of Timotius ("Author").
+
+1. GRANT OF PERSONAL EVALUATION USE
+   Subject to strict compliance with all terms below, Timotius grants an end
+   user a limited, non-exclusive, non-transferable, revocable license to execute
+   unmodified official builds of DWOrigins Super solely for private, personal,
+   non-commercial offline use.
+
+2. RESTRICTIONS
+   Unless expressly authorized in writing by Timotius, you may NOT:
+   a) Copy, reproduce, distribute, sublicense, sell, rent, lease, publish, host,
+      or otherwise redistribute any portion of the source code, assets, or
+      compiled binaries;
+   b) Use DWOrigins Super, in whole or in part, for any commercial product,
+      paid trainer service, SaaS platform, or bundled distribution;
+   c) Modify, obfuscate, debrand, strip, bypass, or alter any copyright notice,
+      source header, PE VERSIONINFO metadata, embedded .rdata binary IP
+      signature, audit log watermark, or "Created by Timotius" attribution;
+   d) Reverse engineer, decompile, or extract proprietary subsystems for the
+      purpose of creating competing works or derivative distributions.
+
+3. THIRD-PARTY COMPONENTS
+   Open-source libraries and runtime frameworks statically or dynamically
+   bundled with DWOrigins Super retain their respective upstream licenses as
+   summarized in NOTICE.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL TIMOTIUS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM USE OF THIS SOFTWARE.
+
+For licensing inquiries or written consent requests, contact Timotius directly.
